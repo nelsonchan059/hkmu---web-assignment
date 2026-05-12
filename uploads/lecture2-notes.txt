@@ -1,0 +1,3 @@
+Sample lecture notes for Lecture 2.
+
+HTTP & REST quick notes.
